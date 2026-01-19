@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Đặt Bàn | Fine Dining</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f7f5f2;
+}
+
+.hero {
+    height: 60vh;
+    background: url("https://images.unsplash.com/photo-1544148103-0773bf10d330") center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 16px;
+}
+
+.gallery {
+    max-width: 1000px;
+    margin: 60px auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 0 20px;
+}
+
+.gallery img {
+    width: calc(33.333% - 20px);
+    height: 200px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.reservation {
+    background: #8b0000;
+    color: white;
+    padding: 50px 20px;
+}
+
+.reservation h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.reservation form {
+    max-width: 900px;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.reservation input {
+    flex: 1 1 280px;
+    padding: 12px;
+    border: none;
+    border-radius: 4px;
+}
+
+.reservation button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: white;
+    color: #8b0000;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+footer {
+    background: #111;
+    color: #aaa;
+    text-align: center;
+    padding: 15px;
+    font-size: 13px;
+}
+
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+    <div>
+        <h1>Đặt Bàn Fine Dining</h1>
+        <p>Trải nghiệm ẩm thực tinh tế trong không gian sang trọng</p>
+    </div>
+</section>
+
+<section class="gallery">
+    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4">
+    <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2">
+    <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1">
+    <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836">
+    <img src="https://images.unsplash.com/photo-1516685018646-549198525c1b">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVuyKScDIr_gLtnmf7K25ozxCqMNFslVhDfA&s">
+
+    
+</section>
+
+<section class="reservation">
+    <h2>Đặt Bàn Ngay</h2>
+
+    <form>
+        <input type="text" placeholder="Họ và tên">
+        <input type="tel" placeholder="Số điện thoại">
+        <input type="email" placeholder="Email">
+        <input type="date">
+        <input type="time">
+        <input type="number" placeholder="Số lượng khách">
+        <button>Gửi Yêu Cầu Đặt Bàn</button>
+    </form>
+</section>
+
+<footer>
+    © 2025 Fine Dining Restaurant. All rights reserved.
+</footer>
+
+</body>
+</html>

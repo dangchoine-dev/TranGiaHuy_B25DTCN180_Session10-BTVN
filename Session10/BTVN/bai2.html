@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Menu món ăn</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+
+        .menu {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            max-width: 1000px;
+            margin: 50px auto;
+            padding: 20px;
+            background-color: #fff;
+        }
+
+        .food-item {
+            width: calc(33.333% - 20px);
+            text-align: center;
+        }
+
+        .food-item img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .food-item p {
+            margin-top: 10px;
+            font-weight: bold;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="menu">
+        <div class="food-item">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba" alt="Macaroons">
+            <p>Macaroons</p>
+        </div>
+
+        <div class="food-item">
+            <img src="https://images.unsplash.com/photo-1550547660-d9450f859349" alt="Hamburger and Fries">
+            <p>Hamburger and Fries</p>
+        </div>
+
+        <div class="food-item">
+            <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8" alt="Basil Leaves and Avocado">
+            <p>Basil Leaves and Avocado on Sliced Bread</p>
+        </div>
+
+        <div class="food-item">
+            <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092" alt="Grilled Meat">
+            <p>Grilled Meat</p>
+        </div>
+
+        <div class="food-item">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836" alt="Fish">
+            <p>Fish</p>
+        </div>
+
+        <div class="food-item">
+            <img src="https://images.unsplash.com/photo-1544025162-d76694265947" alt="Steak">
+            <p>Steak</p>
+        </div>
+    </div>
+
+</body>
+</html>
